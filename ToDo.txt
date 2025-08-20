@@ -5,11 +5,11 @@ Rules by spec (http://semver.org/)
  7. Patch must be set to 0 on increasing Minor 
  8. Patch & Minor must be set to 0 on increasing Major 
  9. Pre-release MAY be used; begins with hyphen immediately following Patch
-    Pre-R may be comprised of ASCII alphanumeric identifiers
+    Pre-R may be composed of ASCII alphanumeric identifiers
     Pre-R may be dot separated identifiers which MUST NOT be empty and MUST NOT lead zero
     Pre-R indicates potential instability or lack back-compat
 10. Build MAY be used; begins with plus sign following Patch or Pre-R
-      may be comprised of ASCII alphanumeric identifiers
+      may be composed of ASCII alphanumeric identifiers
       may be dot separated identifiers which MUST NOT be empty and MUST NOT lead zero
       indicates potential instability or lack back-compat
       SHOULD be ignored for version precedence
